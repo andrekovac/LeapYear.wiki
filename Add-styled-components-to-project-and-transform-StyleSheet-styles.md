@@ -22,7 +22,7 @@ Start with a blank Expo typescript project.
 2. Add `import styled from 'styled-components'` to `App.tsx`
 3. Do you see a Typescript error on that line? When hovering over it, it should recommend you what to do, i.e. to run `yarn add @types/styled-components`.
 
-   Rather run `yarn add --dev @types/styled-components` to add it to dev dependencies instead of normal dependencies.
+   Rather run `yarn add --dev @types/styled-components @types/styled-components-react-native` to add it to dev dependencies instead of normal dependencies.
 
 4. Change the import to `import styled from 'styled-components/native` inside `App.tsx`
 5. Refactor the file to use `styled-components` instead of the React Native StyleSheet
