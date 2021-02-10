@@ -7,7 +7,14 @@
 
 #### Task
 
-Replicate the red-ish welcome screen as seen [on these screenshots](https://github.com/andrekovac/LeapYear#welcome-screen).
+Replicate the red-ish welcome screen as seen [on these screenshots](https://github.com/andrekovac/LeapYear#welcome-screen):
+
+```
+<p align="center">
+    <img alt="Welcome Screen iOS" src="https://github.com/andrekovac/LeapYear/blob/main/docs/WelcomeScreen_ios.png?raw=true" width="200" />
+    <img alt="Welcome Screen Android" src="https://github.com/andrekovac/LeapYear/blob/main/docs/WelcomeScreen_android.png?raw=true" width="180" />
+</p>
+```
 
 Take a look at the **Hints** section below!
 
