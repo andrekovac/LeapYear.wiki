@@ -7,7 +7,7 @@
 
 #### Task
 
-Replicate the red-ish welcome screen as seen on the slides below.
+Replicate the red-ish welcome screen as seen [on these screenshots](https://github.com/andrekovac/LeapYear#welcome-screen).
 
 Take a look at the **Hints** section below!
 
