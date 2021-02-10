@@ -1,4 +1,21 @@
-## Open the terminal and create and start your workshop project.
+## Online Development with Expo Snack
+
+1. Go to <https://snack.expo.io/@andrusch/simple-app>.
+2. In `App.tsx`, change the `backgroundColor` to some nice red (for example `#ff0e64`). 
+3. Change the text to your favorite food.
+4. Remove the following code:
+
+  ```
+  <Card>
+    <AssetExample />
+  </Card>
+  ```
+
+5. Make a screenshot of your App screen and share it in the Chat to show your creativity to the other participants.
+
+## Local Development
+
+Open the terminal and create and start your workshop project.
 
 1. `expo init LeapYear`
 2. Choose `blank typescript`
@@ -14,14 +31,16 @@
 
 7. Open `App.tsx` and change the `backgroundColor` to some nice red (for example `#ff0e64`). 
 8. Change the text to your favorite food.
-9. Make a screenshot of your App screen and share it in the Zoom Chat (or MS Teams General channel) to surprise the other participants.
+9. Make a screenshot of your App screen and share it in the Chat to show your creativity to the other participants.
 
----
 
-10. **Bonus**: Open the developer menu:
-   - Physical Device: Shake your phone
-   - iOS Simulator: Press `Cmd + d`
-   - Android Simulator: Press `Cmd + m` (`Ctrl + m` on Windows)
+## Open the developer menu
+
+Open the developer menu and reload the app:
+
+- Physical Device: Shake your phone
+- iOS Simulator: Press `Cmd + d`
+- Android Simulator: Press `Cmd + m` (`Ctrl + m` on Windows)
 
 
 ## Troubleshooting
