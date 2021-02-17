@@ -32,7 +32,7 @@ Open the terminal and create and start your workshop project.
 You should see something similar to this on your screen:
 
 <p align="center">
-    <img alt="Welcome Screen iOS" src="https://github.com/andrekovac/LeapYear/blob/main/docs/InitialScreen.png?raw=true" width="200" />
+    <img alt="Initial Screen" src="https://github.com/andrekovac/LeapYear/blob/main/docs/InitialScreen.png?raw=true" width="200" />
 </p>
 
 ### Adaptations
