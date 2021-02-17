@@ -29,6 +29,14 @@ Open the terminal and create and start your workshop project.
   
   - **Windows**: First start the Emulator via Android Studio + AVD Manager **before** hitting `a` to build and launch the app on the Android emulator. In case issues arise try to create a new emulator in the AVD Manager.
 
+You should see something similar to this on your screen:
+
+<p align="center">
+    <img alt="Welcome Screen iOS" src="https://github.com/andrekovac/LeapYear/blob/main/docs/InitialScreen.png?raw=true" width="200" />
+</p>
+
+### Adaptations
+
 7. Open `App.tsx` and change the `backgroundColor` to some nice red (for example `#ff0e64`). 
 8. Change the text to your favorite food.
 9. Make a screenshot of your App screen and share it in the Chat to show your creativity to the other participants.
